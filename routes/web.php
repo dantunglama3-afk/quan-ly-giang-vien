@@ -32,3 +32,7 @@ Route::get('/lien-ket', function () {
     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';
     return $html;
 })->name('links');
+// Route xem đơn vị theo mã (chỉ nhận chữ in hoa) - Bài tập 7
+Route::get('/don-vi/{ma}', function ($ma) {
+    return 'Thông tin đơn vị có mã: ' . $ma;
+})->where('ma', '[A-Z]+')->name('donvi.show');
