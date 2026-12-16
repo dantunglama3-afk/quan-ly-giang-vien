@@ -7,7 +7,11 @@
     <p class="page-subtitle">Thông tin về hệ thống</p>
 
     <div class="card-box">
-        <p>Hệ thống quản lý giảng viên là dự án thực hành môn MH31 - Xây dựng website bằng phần mềm mã nguồn mở.</p>
-        <p class="mb-0">Trang này dùng chung layout với trang Tổng quan: thanh trên, menu trái, chân trang chỉ khai báo một lần.</p>
+        <p><strong>Môn học:</strong> {{ $monHoc }}</p>
+        <p><strong>Đơn vị:</strong> {{ $donVi }}</p>
+        <p class="mb-2"><strong>Công nghệ sử dụng:</strong></p>
+        @foreach ($congNghe as $tenCongNghe)
+            <span class="badge text-bg-danger fs-6 me-1">{{ $tenCongNghe }}</span>
+        @endforeach
     </div>
 @endsection
