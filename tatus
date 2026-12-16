@@ -1,0 +1,13 @@
+[1mdiff --git a/routes/web.php b/routes/web.php[m
+[1mindex 339f1fb..c3b4724 100644[m
+[1m--- a/routes/web.php[m
+[1m+++ b/routes/web.php[m
+[36m@@ -32,3 +32,7 @@[m
+     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';[m
+     return $html;[m
+ })->name('links');[m
+[32m+[m[32m// Trang liên hệ: thêm ở nhánh feature/trang-lien-he (Bài tập 6)[m
+[32m+[m[32mRoute::get('/lien-he', function () {[m
+[32m+[m[32m    return 'Liên hệ: Khoa Công nghệ thông tin - Trường Cao đẳng nghề Bách khoa Hà Nội - Email: cntt@hactech.edu.vn';[m
+[32m+[m[32m})->name('lienhe');[m
+\ No newline at end of file[m
